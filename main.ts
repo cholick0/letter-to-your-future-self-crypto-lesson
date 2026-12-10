@@ -2,11 +2,13 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY = `Dear future me,
 
-Remember the screenshot you sent your brother at +$412, green and glowing, because for once you wanted to look like the one who knew. You held the coin two extra days just so that photo would not become a lie. It cost $260 to protect a picture.
+Remember the screenshot you sent your brother at +$412, and his reply: "teach me." You held the coin two extra days so that photo would not become a lie, and paid $260 to protect it. The market never saw that screenshot. Only your pride did.
 
-So before you buy, write the reason in one plain sentence. Before you sell, read it out loud. If the reason is still true, stay. If it is only pride, leave — no one is keeping your score but you.
+So write the reason before you buy, in one plain sentence. Read it aloud before you sell. If it is still true, stay. If it is only pride, leave.
 
-Love, the you who learned.`;
+Delete the screenshot. Keep the sentence.
+
+Love, me`;
 
 const OUT_PATH = "/output/entry.txt";
 const MIN_CHARS = 1;
